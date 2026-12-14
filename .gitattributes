@@ -1,0 +1,42 @@
+*.uasset binary
+*.umap binary
+*.dna filter=lfs diff=lfs merge=lfs -text
+*.png binary
+Content/Characters/Mannequins/Meshes/SKM_Manny_Simple.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Meshes/SKM_Manny.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Meshes/SKM_Quinn_Simple.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Meshes/SKM_Quinn.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Rigs/CR_Mannequin_Body.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Manny/T_Manny_01_BN.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Manny/T_Manny_01_MSR_MSK.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Manny/T_Manny_02_BN.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Manny/T_Manny_02_CCRCCPlastic_MSK.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Manny/T_Manny_02_MSR_MSK.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Quinn/T_Quinn_01_CCRCCPlastic_MSK.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Quinn/T_Quinn_01ID_BN.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Quinn/T_Quinn_01ID_MSR_MSK.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Quinn/T_Quinn_02_CCRCCPlastic_MSK.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Quinn/T_Quinn_02ID_BN.uasset filter=lfs diff=lfs merge=lfs -text
+Content/Characters/Mannequins/Textures/Quinn/T_Quinn_02ID_MSR_MSK.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Common/f_med_nrw_preview.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Common/MetaHuman_ControlRig.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Face/Face_Archetype.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Face/Face_ControlBoard_CtrlRig.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Face/simple_face_CtrlRig.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Female/Medium/NormalWeight/Body/f_med_nrw_body.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Male/Medium/NormalWeight/Bottoms/Jeans/m_med_nrw_btm_jeans_nrm.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Male/Textures/male_001/8K/male_body_cavity_map.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Male/Textures/male_001/8K/male_body_normal_map.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Materials/Crewneckt/Male/M_m_top_crewneckt_N.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Materials/Jeans/btm_jeans_nrm_D.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Materials/Textures/TeethGumsNormal.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Common/Materials/Textures/Clothing/Macros/macro_pilling_N.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Body/BodyBaseColor.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Face/Ettore_FaceMesh.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Face/FaceCavity_MAIN.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Face/FaceNormal_MAIN_LOD.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Face/FaceNormal_MAIN.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Face/FaceNormal_WM1.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Face/FaceNormal_WM2.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/Face/FaceNormal_WM3.uasset filter=lfs diff=lfs merge=lfs -text
+Content/MetaHumans/Ettore/MaleHair/Hair/Hair_S_Messy.uasset filter=lfs diff=lfs merge=lfs -text
